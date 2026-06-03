@@ -1,0 +1,48 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/TF
+      Enabled: true
+      Name: TF
+    - Class: rviz_default_plugins/Path
+      Enabled: true
+      Name: Global Path
+      Topic:
+        Value: /global_path
+      Color: 25; 90; 210
+      Line Style: Lines
+      Line Width: 0.06
+    - Class: rviz_default_plugins/Path
+      Enabled: true
+      Name: Smoothed Path
+      Topic:
+        Value: /smoothed_path
+      Color: 20; 160; 85
+      Line Style: Lines
+      Line Width: 0.08
+    - Class: rviz_default_plugins/Pose
+      Enabled: true
+      Name: Exploration Goal
+      Topic:
+        Value: /exploration_goal
+      Color: 255; 120; 20
+    - Class: rviz_default_plugins/Pose
+      Enabled: true
+      Name: Way Point
+      Topic:
+        Value: /way_point
+      Color: 180; 40; 210
+  Enabled: true
+  Global Options:
+    Fixed Frame: map
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+  Value: true
+Window Geometry:
+  Height: 900
+  Width: 1200

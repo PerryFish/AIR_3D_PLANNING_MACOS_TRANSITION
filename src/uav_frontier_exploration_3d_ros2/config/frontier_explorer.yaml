@@ -1,0 +1,51 @@
+frontier_explorer_node:
+  ros__parameters:
+    use_sim_time: false
+    map_frame: "map"
+    robot_frame: "base_link"
+
+    octomap_topic: "/octomap_binary"
+    odom_topic: "/odom"
+    exploration_goal_topic: "/exploration_goal"
+    waypoint_topic: "/way_point"
+    global_path_topic: "/global_path"
+    smoothed_path_topic: "/smoothed_path"
+    frontier_marker_topic: "/frontier_markers"
+    planner_debug_marker_topic: "/planner_debug_markers"
+    planner_status_topic: "/planner_status"
+
+    planning_rate_hz: 1.0
+    voxel_resolution: 0.2
+    frontier_cluster_distance: 1.0
+    frontier_min_cluster_size: 5
+    min_goal_distance: 1.0
+    max_goal_distance: 25.0
+
+    information_gain_weight: 1.0
+    distance_weight: 0.4
+    height_weight: 0.2
+
+    sensor_range: 10.0
+
+    min_x: -50.0
+    max_x: 50.0
+    min_y: -50.0
+    max_y: 50.0
+    min_z: 0.3
+    max_z: 5.0
+
+    grid_resolution: 0.3
+    safety_radius: 0.4
+    heuristic_weight: 1.2
+    max_planning_time: 1.0
+    max_expanded_nodes: 200000
+    goal_tolerance: 0.5
+    allow_unknown_traversal: false
+    astar_neighbor_mode: 26
+
+    enable_path_smoothing: true
+    max_waypoint_spacing: 1.0
+
+    max_replan_failures: 5
+    failed_goal_blacklist_radius: 1.0
+    failed_goal_blacklist_timeout: 30.0

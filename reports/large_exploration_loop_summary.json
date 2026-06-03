@@ -1,0 +1,23 @@
+{
+  "coverage_start": 0.052,
+  "coverage_final": 0.905,
+  "cycle_count": 235,
+  "goal_count": 36,
+  "trail_points": 4327,
+  "trail_length": 129.78000000000372,
+  "manager_summary": {
+    "state": "FOLLOWING_PATH",
+    "coverage": 0.899,
+    "unknown_voxels": 3615.0,
+    "cycle_count": 0,
+    "goal_count": 36,
+    "replan_count": 17,
+    "fallback_goal_count": 23,
+    "short_path_reject_count": 0,
+    "consecutive_short_path_replans": 0,
+    "trail_points": 4332,
+    "trail_length": 129.93,
+    "runtime_sec": 235.003,
+    "last_planner_status": "NO_REACHABLE_FRONTIER_CANDIDATE"
+  }
+}

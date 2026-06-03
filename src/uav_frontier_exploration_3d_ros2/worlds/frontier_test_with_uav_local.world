@@ -1,0 +1,96 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="frontier_test_with_uav_local">
+    <plugin name="gazebo_ros_state" filename="libgazebo_ros_state.so">
+      <update_rate>20.0</update_rate>
+    </plugin>
+    <plugin name="gazebo_model_pose_sync" filename="/home/nuaa/ZHY/3DPlanner/install/uav_frontier_exploration_3d_ros2/lib/libgazebo_model_pose_sync_plugin.so">
+      <model_name>simple_uav</model_name>
+    </plugin>
+
+    <gravity>0 0 -9.81</gravity>
+    <scene>
+      <ambient>0.45 0.45 0.45 1</ambient>
+      <background>0.78 0.82 0.88 1</background>
+    </scene>
+
+    <light name="sun_local" type="directional">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 8 0 0 0</pose>
+      <diffuse>0.85 0.85 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.4 0.2 -1.0</direction>
+    </light>
+
+    <model name="local_ground">
+      <static>true</static>
+      <pose>3.5 0 -0.025 0 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>10.0 5.0 0.05</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>10.0 5.0 0.05</size></box></geometry><material><ambient>0.35 0.38 0.36 1</ambient><diffuse>0.35 0.38 0.36 1</diffuse></material></visual>
+      </link>
+    </model>
+
+    <model name="simple_uav">
+      <static>false</static>
+      <pose>0 0 1 0 0 0</pose>
+      <link name="base_link">
+        <inertial>
+          <mass>1.5</mass>
+          <inertia>
+            <ixx>0.03</ixx><ixy>0</ixy><ixz>0</ixz>
+            <iyy>0.03</iyy><iyz>0</iyz><izz>0.05</izz>
+          </inertia>
+        </inertial>
+        <collision name="collision"><geometry><box><size>0.45 0.35 0.16</size></box></geometry></collision>
+        <visual name="body"><geometry><box><size>0.45 0.35 0.16</size></box></geometry><material><ambient>0.1 0.35 0.8 1</ambient><diffuse>0.1 0.35 0.8 1</diffuse></material></visual>
+        <visual name="mast"><pose>0 0 0.14 0 0 0</pose><geometry><cylinder><radius>0.05</radius><length>0.18</length></cylinder></geometry><material><ambient>0.05 0.05 0.06 1</ambient><diffuse>0.05 0.05 0.06 1</diffuse></material></visual>
+      </link>
+    </model>
+
+    <model name="left_corridor_wall">
+      <static>true</static>
+      <pose>3.5 1.8 0.75 0 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>8.0 0.25 1.5</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>8.0 0.25 1.5</size></box></geometry><material><ambient>0.7 0.35 0.25 1</ambient><diffuse>0.7 0.35 0.25 1</diffuse></material></visual>
+      </link>
+    </model>
+
+    <model name="right_corridor_wall">
+      <static>true</static>
+      <pose>3.5 -1.8 0.75 0 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>8.0 0.25 1.5</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>8.0 0.25 1.5</size></box></geometry><material><ambient>0.7 0.35 0.25 1</ambient><diffuse>0.7 0.35 0.25 1</diffuse></material></visual>
+      </link>
+    </model>
+
+    <model name="obstacle_left_1">
+      <static>true</static>
+      <pose>2.2 0.85 0.75 0 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>0.6 0.9 1.5</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.6 0.9 1.5</size></box></geometry><material><ambient>0.25 0.45 0.8 1</ambient><diffuse>0.25 0.45 0.8 1</diffuse></material></visual>
+      </link>
+    </model>
+
+    <model name="obstacle_right_1">
+      <static>true</static>
+      <pose>3.8 -0.85 0.75 0 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>0.6 0.9 1.5</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.6 0.9 1.5</size></box></geometry><material><ambient>0.25 0.45 0.8 1</ambient><diffuse>0.25 0.45 0.8 1</diffuse></material></visual>
+      </link>
+    </model>
+
+    <model name="obstacle_left_2">
+      <static>true</static>
+      <pose>5.4 0.65 0.75 0 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>0.6 0.8 1.5</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.6 0.8 1.5</size></box></geometry><material><ambient>0.25 0.45 0.8 1</ambient><diffuse>0.25 0.45 0.8 1</diffuse></material></visual>
+      </link>
+    </model>
+  </world>
+</sdf>

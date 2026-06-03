@@ -1,0 +1,15 @@
+# Minimal RViz2 setup note for uav_frontier_exploration_3d_ros2.
+#
+# If this placeholder does not load as a full RViz config on your machine,
+# open rviz2 and add these displays manually:
+#
+# 1. TF
+# 2. MarkerArray: /frontier_markers
+# 3. PoseStamped: /exploration_goal
+# 4. PoseStamped: /way_point
+# 5. OctoMap: /octomap_binary
+# 6. Path: /global_path
+# 7. Path: /smoothed_path
+# 8. MarkerArray: /planner_debug_markers
+#
+# Set Fixed Frame to: map

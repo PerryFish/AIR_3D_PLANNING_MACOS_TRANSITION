@@ -1,0 +1,22 @@
+{
+  "coverage_start": 0.411,
+  "coverage_final": 0.782,
+  "cycle_count": 8,
+  "goal_count": 4,
+  "trail_points": 135,
+  "trail_length": 4.020000000000005,
+  "manager_summary": {
+    "state": "GOAL_REACHED",
+    "coverage": 0.782,
+    "cycle_count": 1,
+    "goal_count": 4,
+    "replan_count": 2,
+    "fallback_goal_count": 2,
+    "short_path_reject_count": 0,
+    "consecutive_short_path_replans": 0,
+    "trail_points": 128,
+    "trail_length": 3.81,
+    "runtime_sec": 8.0,
+    "last_planner_status": "no_valid_frontier_goal"
+  }
+}

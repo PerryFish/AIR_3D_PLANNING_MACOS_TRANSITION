@@ -1,0 +1,15 @@
+build/
+install/
+log/
+logs/
+*.bag
+*.db3
+*.sqlite3
+*.pyc
+__pycache__/
+.DS_Store
+*.o
+*.so
+*.a
+.cache/
+backups/

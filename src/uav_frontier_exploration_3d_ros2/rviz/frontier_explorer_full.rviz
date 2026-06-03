@@ -1,0 +1,85 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Enabled: true
+      Name: Grid
+      Plane: XY
+      Reference Frame: map
+    - Class: rviz_default_plugins/TF
+      Enabled: true
+      Name: TF
+    - Class: rviz_default_plugins/Odometry
+      Enabled: true
+      Name: Odometry
+      Topic:
+        Value: /odom
+      Shape: Arrow
+      Color: 255; 255; 255
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: Frontier Markers
+      Topic:
+        Value: /frontier_markers
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: Planner Debug Markers
+      Topic:
+        Value: /planner_debug_markers
+    - Class: rviz_default_plugins/Path
+      Enabled: true
+      Name: Global Path
+      Topic:
+        Value: /global_path
+      Color: 25; 100; 255
+      Line Style: Lines
+      Line Width: 0.06
+    - Class: rviz_default_plugins/Path
+      Enabled: true
+      Name: Smoothed Path
+      Topic:
+        Value: /smoothed_path
+      Color: 25; 255; 80
+      Line Style: Lines
+      Line Width: 0.08
+    - Class: rviz_default_plugins/Pose
+      Enabled: true
+      Name: Exploration Goal
+      Topic:
+        Value: /exploration_goal
+      Color: 255; 120; 20
+    - Class: rviz_default_plugins/Pose
+      Enabled: true
+      Name: Way Point
+      Topic:
+        Value: /way_point
+      Color: 180; 40; 210
+  Enabled: true
+  Global Options:
+    Background Color: 48; 48; 48
+    Fixed Frame: map
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 12
+      Focal Point:
+        X: 3
+        Y: 0
+        Z: 1
+      Name: Current View
+      Pitch: 0.6
+      Target Frame: map
+      Yaw: 0.8
+Window Geometry:
+  Height: 900
+  Width: 1400
